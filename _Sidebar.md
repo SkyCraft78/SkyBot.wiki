@@ -11,3 +11,9 @@
 [3. Mode Premium ](https://github.com/SkyCraft78/SkyBot/wiki/3.-Mode-Premium ) 
 
 [4. Liste des Commandes ](https://github.com/SkyCraft78/SkyBot/wiki/4.-Commandes ) 
+
+## Tutoriels
+
+
+
+[Embed Personnalisé](https://github.com/SkyCraft78/SkyBot/wiki/Embed-Personnalis%C3%A9)
