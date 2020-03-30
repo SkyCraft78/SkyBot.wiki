@@ -14,6 +14,6 @@
 
 ## Tutoriels
 
-
+[PlaceHolders](https://github.com/SkyCraft78/SkyBot/wiki/PlaceHolders)
 
 [Embed Personnalisé](https://github.com/SkyCraft78/SkyBot/wiki/Embed-Personnalis%C3%A9)
