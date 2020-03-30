@@ -56,12 +56,12 @@ Voici les commandes permettant de personnaliser la description :
 ```
 s!embed edit <nom de l'embed> description <titre>
 ```
-Pour notre cas, nous aimerions que l'embed `Aide` est comme titre `Tapez la commande {P}help !`. Voici donc la commande à effectuer :
+Pour notre cas, nous aimerions que l'embed `Aide` est comme titre `Tapez la commande <préfix>help !`. <préfix> sera remplacé par le préfixe configuré de SkyBot. Voici donc la commande à effectuer :
 
 ```
-s!embed edit aide description Tapez la commande {P}help !
+s!embed edit aide description Tapez la commande {PREFIX}help !
 ```
-> NOTE : Dans la description, c'est possible de sauter des lignes. Le `{P}` sera remplacé par le préfix configuré.
+> NOTE : Dans la description, c'est possible de sauter des lignes. Le `{PREFIX}` sera remplacé par le préfix configuré.
 
 > Plus d'info sur les PlaceHolders [ICI](https://github.com/SkyCraft78/SkyBot/wiki/PlaceHolders) !
  
