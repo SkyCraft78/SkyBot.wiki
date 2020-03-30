@@ -22,17 +22,7 @@ s!embed load aide
 ```
 > Il enverra dans le salon l'embed Aide, tout en supprimant votre commande.
 
-```
-s!embed load aide #général
-```
-> Il enverra dans le salon #général l'embed Aide, tout en supprimant votre commande.
-
-```
-s!embed load aide 692735105512374343
-```
-> Il enverra dans le salon, avec l'ID 692735105512374343, l'embed Aide, tout en supprimant votre commande.
-
-## Personnaliser le Titre et la Description : 
+## Personnaliser le Titre, la Description et le Footer : 
 
 ### Titre : 
 
@@ -47,6 +37,19 @@ s!embed edit aide title Besoin d'Aide ?
 ```
 > NOTE : Dans le titre, c'est impossible de sauter des lignes.
 
+### Titre : 
+
+Voici les commandes permettant de personnaliser le footer : 
+```
+s!embed edit <nom de l'embed> footer <footer>
+```
+Pour notre cas, nous aimerions que l'embed `Aide` est comme footer `Demandé par <nom du membre>`, et que <nom du membre> sois remplacé par la personne qui a demandé l'embed. Voici donc la commande à effectuer :
+
+```
+s!embed edit aide footer Demandé par {MEMBRE_PSEUDO}
+```
+> NOTE : Dans le footer, c'est impossible de sauter des lignes, ou de mettre des mentions.
+
 ### Description :
 
 Voici les commandes permettant de personnaliser la description : 
@@ -60,5 +63,5 @@ s!embed edit aide description Tapez la commande {P}help !
 ```
 > NOTE : Dans la description, c'est possible de sauter des lignes. Le `{P}` sera remplacé par le préfix configuré.
 
-> Plus d'info sur les PlaceHolders ICI !
+> Plus d'info sur les PlaceHolders [ICI](https://github.com/SkyCraft78/SkyBot/wiki/PlaceHolders) !
  
