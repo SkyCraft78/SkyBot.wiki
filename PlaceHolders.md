@@ -25,3 +25,4 @@ Les PlaceHolders sont uniquement disponible dans certains cas. Il seront remplac
 | {DATE} | Remplacé par la date exacte |
 | {PREMIUM} | Remplacé par oui ou non suivant le mode Premium de SkyBot sur le Serveur |
 | {PREFIX} | Remplacé par le préfix de SkyBot donfiguré sur le serveur |
+| {LIGNE} | Permet un saut de ligne |
