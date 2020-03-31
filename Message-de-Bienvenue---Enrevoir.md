@@ -8,6 +8,8 @@ Pour configurer le Salon, voici  la commande :
 s!bvn salon <salon>
 ```
 
+# Configuration du Message 
+
 Une fois le salon configurer, vous avez le choix entre 2 type de message : 
 
 * Textuels
