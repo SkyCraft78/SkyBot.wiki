@@ -21,3 +21,5 @@
 [Message de Bienvenue / Enrevoir](https://github.com/SkyCraft78/SkyBot/wiki/Message-de-Bienvenue-&-Enrevoir)
 
 [Commandes Custom](https://github.com/SkyCraft78/SkyBot/wiki/Commandes-Custom)
+
+[Modules](https://github.com/SkyCraft78/SkyBot/wiki/Modules)
